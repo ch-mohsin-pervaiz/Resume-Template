@@ -1,0 +1,315 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #eef2f4;
+    color: #3e4652;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+.resume {
+    width: min(1080px, 100%);
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.intro {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 0;
+    padding: 64px 56px 48px;
+}
+
+.photo-column {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.profile-image {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    aspect-ratio: 0.87;
+    object-fit: cover;
+    object-position: center top;
+    border: 1px solid #f0f0f0;
+}
+
+.info-column {
+    padding-left: 30px;
+}
+
+.hello-badge {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 24px;
+    padding: 7px 13px;
+    background-color: #00c878;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.hello-badge::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    border-top: 8px solid #00c878;
+    border-right: 8px solid transparent;
+}
+
+h1 {
+    margin: 0;
+    color: #59616d;
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 300;
+    line-height: 1.15;
+}
+
+h1 strong {
+    color: #37404d;
+    font-weight: 700;
+}
+
+.job-title {
+    margin: 5px 0 25px;
+    color: #69717c;
+    font-size: 20px;
+}
+
+hr {
+    margin: 0 0 26px;
+    border: 0;
+    border-top: 1px solid #e5e7e9;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 17px;
+}
+
+.contact-item {
+    display: grid;
+    grid-template-columns: 125px 1fr;
+    gap: 14px;
+    align-items: start;
+}
+
+.label {
+    color: #333941;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.value {
+    color: #a1a7af;
+    font-size: 15px;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+a.value:hover {
+    color: #00b96f;
+}
+
+.vacation-button {
+    display: inline-block;
+    background-color: #00c878;
+    color: white;
+    border: none;
+    border-radius: 2px;
+    padding: 4px 7px;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: left;
+    cursor: default;
+}
+
+.vacation-item {
+    align-items: center;
+}
+
+.summary {
+    margin-top: 34px;
+    padding-top: 25px;
+    border-top: 1px solid #e5e7e9;
+}
+
+.summary h2 {
+    margin: 0 0 10px;
+    color: #37404d;
+    font-size: 21px;
+}
+
+.summary p {
+    margin: 0;
+    color: #727a84;
+    font-size: 15px;
+}
+
+.social-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    min-height: 92px;
+    padding: 20px;
+    background-color: #00c878;
+    border-top: 3px solid #08b970;
+}
+
+.social-bar span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 34px;
+    min-height: 34px;
+    color: white;
+    font-size: 19px;
+}
+
+@media (max-width: 760px) {
+    .intro {
+        grid-template-columns: 1fr;
+        padding: 35px 28px 40px;
+    }
+
+    .photo-column {
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+
+    .profile-image {
+        width: 300px;
+        max-width: 100%;
+    }
+
+    .info-column {
+        padding-left: 0;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 430px) {
+    body {
+        background-color: white;
+    }
+
+    .resume {
+        width: 100%;
+        box-shadow: none;
+    }
+
+    .intro {
+        display: block;
+        padding: 20px 15px 30px;
+    }
+
+    .photo-column {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 25px;
+    }
+
+    .profile-image {
+        width: 250px;
+        height: 290px;
+        max-width: 80%;
+        aspect-ratio: auto;
+        object-fit: cover;
+    }
+
+    .info-column {
+        padding-left: 0;
+    }
+
+    .hello-badge {
+        margin-bottom: 20px;
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .job-title {
+        font-size: 17px;
+        margin-bottom: 22px;
+    }
+
+    .contact-item {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        margin-bottom: 18px;
+    }
+
+    .label {
+        display: block;
+        margin-bottom: 2px;
+    }
+
+    .value {
+        display: block;
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .vacation-button {
+        width: fit-content;
+        padding: 4px 7px;
+        font-size: 11px;
+    }
+
+    .vacation-item {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .summary {
+        margin-top: 25px;
+        padding-top: 20px;
+    }
+
+    .summary h2 {
+        font-size: 20px;
+    }
+
+    .summary p {
+        font-size: 14px;
+    }
+
+    .social-bar {
+        gap: 25px;
+        min-height: 72px;
+        padding: 18px 10px;
+    }
+
+    .social-bar span {
+        min-width: 30px;
+        min-height: 30px;
+        font-size: 18px;
+    }
+}
